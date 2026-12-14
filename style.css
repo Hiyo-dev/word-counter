@@ -1,0 +1,47 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #eef7fb;
+  color: #1b3a4b;
+}
+
+.main{
+    text-align: center;
+}
+
+.main h1{
+    font-size: 50px;
+}
+
+.main p{
+    font-size: 20px;
+}
+
+#input {
+  width: 100%;
+  max-width: 800px;
+  height: 250px;
+  padding: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+  box-sizing: border-box;
+  resize: vertical;
+  background-color: #ffffff;
+  color: #1b3a4b;
+  border: 1px solid #b8dce8;
+}
+
+#goal {
+  background-color: #ffffff;
+  color: #1b3a4b;
+  border: 1px solid #b8dce8;
+}
+
+.result{
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 200px;
+    height: 100px;
+    margin: 0 auto;
+    border-radius: 24px;
+}
